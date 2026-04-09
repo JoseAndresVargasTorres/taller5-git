@@ -1,6 +1,13 @@
+
 Pasatiempos de Jose Andres, Yendry 
 
 >>> Yendry disfruta de <
 - Bailar 
 - Fotografiar atardeceres 
 - Dibujar
+
+--A Jose le gusta--
+* Leer novelas de ciencia ficción
+* Fotografía urbana
+* Cocinar comida italiana
+
